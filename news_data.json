@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T15:53:20.890503",
+  "updated_at": "2026-11-29T15:55:54.706344",
   "total": 100,
   "items": [
     {
@@ -267,6 +267,54 @@
       "category": "news"
     },
     {
+      "title": "估值430亿、明年1月量产：何小鹏详谈人形机器人何以反向颠覆车企",
+      "url": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sun, 29 Nov 2026 21:52:37 GMT",
+      "category": "news"
+    },
+    {
+      "title": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+      "url": "https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sun, 29 Nov 2026 11:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+      "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sun, 29 Nov 2026 10:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+      "url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sun, 29 Nov 2026 10:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+      "url": "https://www.infoq.cn/article/7KVcvo2OcctG72LS3FrA?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sun, 29 Nov 2026 10:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+      "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sun, 29 Nov 2026 08:00:00 GMT",
+      "category": "news"
+    },
+    {
       "title": "Perplexity and Intelligence",
       "url": "https://openai.com/index/perplexity-and-intelligence",
       "source": "OpenAI",
@@ -531,30 +579,6 @@
       "category": "news"
     },
     {
-      "title": "给 AI 编码智能体装上知识库，反而更费 Token？JioHotstar 测完六种方案，文件搜索依然能打",
-      "url": "https://www.infoq.cn/article/Ql4GGMIEqA3bI2W2lh7h?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Fri, 27 Nov 2026 15:00:00 GMT",
-      "category": "news"
-    },
-    {
-      "title": "Netflix Titus为容器增加单租户VM隔离",
-      "url": "https://www.infoq.cn/article/QqEgs5GtC5gbwqcV5OSR?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Fri, 27 Nov 2026 14:00:00 GMT",
-      "category": "news"
-    },
-    {
-      "title": "Snowflake 实时分析：流式摄取、实时更新与低延迟查询 ｜ 技术趋势",
-      "url": "https://www.infoq.cn/article/oCd3rsle0TZvPLRwRdXY?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Fri, 27 Nov 2026 14:00:00 GMT",
-      "category": "news"
-    },
-    {
       "title": "GPUWorks 26.12.0 发布：接入 K8s 与 Slurm，解锁更多 GPU 资源接入",
       "url": "https://www.oschina.net/news/503855",
       "source": "开源中国",
@@ -568,30 +592,6 @@
       "source": "开源中国",
       "summary": "本版概要 v2.4.8 是 2.4.7 之后的稳定性与运维体验版本：补齐 AI 助手的日志/实例检索与空回复兜底， 新增登录会话超时管理，并让 H2 元数据库异常时不再把整个页面打成无提示的 500。建议所有 2.4.x 用户升级。 新增 AI 助手工具增强：新增 search_logs 查询当前实例日志、search_instance_code 检索 部署 jar 中的配置...",
       "published": "Fri, 27 Nov 2026 13:32:19 +0800",
-      "category": "news"
-    },
-    {
-      "title": "DoorDash利用AI智能体将生鲜杂货复购延迟从16秒降至2秒",
-      "url": "https://www.infoq.cn/article/2uDBVKjk3kJXRb6CqQfu?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Fri, 27 Nov 2026 13:00:00 GMT",
-      "category": "news"
-    },
-    {
-      "title": "PingCAP数据泄露事件暴露客户记录与源代码",
-      "url": "https://www.infoq.cn/article/6UjMUVRIFFCoUUZzZuqW?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Fri, 27 Nov 2026 12:00:00 GMT",
-      "category": "news"
-    },
-    {
-      "title": "JEP 543在JDK 28中结束七轮预览，正式定稿结构化并发功能",
-      "url": "https://www.infoq.cn/article/dsu2PlHW6JXNquGpJZNe?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Fri, 27 Nov 2026 11:00:00 GMT",
       "category": "news"
     },
     {
