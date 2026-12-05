@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T15:31:17.826382",
+  "updated_at": "2026-12-05T15:59:52.963537",
   "total": 100,
   "items": [
     {
@@ -115,27 +115,11 @@
       "category": "news"
     },
     {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "published": "Tue, 24 Nov 2026 13:00:00 GMT",
-      "category": "news"
-    },
-    {
       "title": "Put Gemini to work for you",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
       "source": "Google AI",
       "summary": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
       "published": "Tue, 17 Nov 2026 17:00:00 +0000",
-      "category": "news"
-    },
-    {
-      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-      "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-      "source": "Wired",
-      "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
-      "published": "Tue, 01 Dec 2026 20:42:45 +0000",
       "category": "news"
     },
     {
@@ -208,22 +192,6 @@
       "source": "Wired",
       "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
       "published": "Thu, 03 Dec 2026 22:13:08 +0000",
-      "category": "news"
-    },
-    {
-      "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
-      "url": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Thu, 03 Dec 2026 21:47:44 GMT",
-      "category": "news"
-    },
-    {
-      "title": "企业 AI 的下一场硬仗，在数据层",
-      "url": "https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Thu, 03 Dec 2026 21:42:25 GMT",
       "category": "news"
     },
     {
@@ -315,6 +283,46 @@
       "category": "news"
     },
     {
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "source": "Wired",
+      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "published": "Sat, 05 Dec 2026 13:00:00 +0000",
+      "category": "news"
+    },
+    {
+      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sat, 05 Dec 2026 11:09:13 GMT",
+      "category": "news"
+    },
+    {
+      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sat, 05 Dec 2026 11:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sat, 05 Dec 2026 10:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sat, 05 Dec 2026 10:00:00 GMT",
+      "category": "news"
+    },
+    {
       "title": "AI has helped crack the No. 1 problem in math. What now?",
       "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
       "source": "MIT Tech Review",
@@ -375,14 +383,6 @@
       "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
       "source": "OpenAI",
       "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "published": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "category": "news"
-    },
-    {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "source": "OpenAI",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
       "published": "Mon, 30 Nov 2026 00:00:00 GMT",
       "category": "news"
     },
@@ -456,6 +456,14 @@
       "source": "InfoQ",
       "summary": "点击查看原文>",
       "published": "Fri, 04 Dec 2026 16:16:12 GMT",
+      "category": "news"
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "published": "Fri, 04 Dec 2026 16:00:00 GMT",
       "category": "news"
     },
     {
@@ -619,22 +627,6 @@
       "category": "news"
     },
     {
-      "title": "万人奔赴大会的InfoQ技术大会是如何策划的？",
-      "url": "https://www.infoq.cn/article/WHw8rB5veCS2EWjJO4d0?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Fri, 04 Dec 2026 09:50:00 GMT",
-      "category": "news"
-    },
-    {
-      "title": "早咖啡 Day 4｜直击 re:Invent 2026，AI 正在重塑底层技术",
-      "url": "https://www.infoq.cn/article/JDTj4iFwxifPf4rLXsbG?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Fri, 04 Dec 2026 09:30:07 GMT",
-      "category": "news"
-    },
-    {
       "title": "Verre 0.5.5 发布，升级语音输入与会话搜索",
       "url": "https://www.oschina.net/news/504046",
       "source": "开源中国",
@@ -643,164 +635,172 @@
       "category": "news"
     },
     {
-      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
-      "url": "https://arxiv.org/abs/2612.04372",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.04372v1 Announce Type: new  Abstract: Science is cumulative. The abundant results now generated by AI agents are therefore useful for the advancement of science only if they compress knowle",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "published": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "category": "news"
     },
     {
-      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
-      "url": "https://arxiv.org/abs/2612.04420",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.04420v1 Announce Type: new  Abstract: AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing breaks down when AI age",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "Postman silently auto-installs AI plugins and attempts to share all API data",
+      "url": "https://github.com/postmanlabs/postman-app-support/issues/14370",
+      "source": "Hacker News",
+      "summary": "⭐ 1533 points | by sidgarimella | 💬 500 comments",
+      "published": "2026-11-03T17:22:37Z",
+      "category": "community"
     },
     {
-      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
-      "url": "https://arxiv.org/abs/2612.04441",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.04441v1 Announce Type: new  Abstract: At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "AI-generated posters don’t have to be horrible",
+      "url": "https://john.hartnup.uk/2026/06/07/ai-event-posters.html",
+      "source": "Hacker News",
+      "summary": "⭐ 1902 points | by ereiamjh | 💬 962 comments",
+      "published": "2026-09-19T09:20:58Z",
+      "category": "community"
     },
     {
-      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-      "url": "https://arxiv.org/abs/2612.04464",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.04464v1 Announce Type: new  Abstract: Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "Open source AI must win",
+      "url": "https://opensourceaimustwin.com/?share=v2",
+      "source": "Hacker News",
+      "summary": "⭐ 1603 points | by vednig | 💬 482 comments",
+      "published": "2026-06-13T02:14:24Z",
+      "category": "community"
     },
     {
-      "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
-      "url": "https://arxiv.org/abs/2612.04470",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.04470v1 Announce Type: new  Abstract: AI agents often run in restricted sessions where some tools must stay off, like a temporary chat without memory or a read-only mode. Banning an attache",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "AI agent bankrupted their operator while trying to scan DN42",
+      "url": "https://lantian.pub/en/article/fun/ai-agent-bankrupted-their-operator-scan-dn42lantian.lantian/",
+      "source": "Hacker News",
+      "summary": "⭐ 1467 points | by xiaoyu2006 | 💬 536 comments",
+      "published": "2026-06-12T04:42:53Z",
+      "category": "community"
     },
     {
-      "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
-      "url": "https://arxiv.org/abs/2612.04538",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.04538v1 Announce Type: new  Abstract: LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee ma",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "Artificial intelligence is not conscious – Ted Chiang",
+      "url": "https://www.theatlantic.com/philosophy/2026/06/no-artificial-intelligence-is-not-conscious/687378/",
+      "source": "Hacker News",
+      "summary": "⭐ 800 points | by lordleft | 💬 1381 comments",
+      "published": "2026-06-03T17:51:37Z",
+      "category": "community"
     },
     {
-      "title": "Intelligence as a Resource",
-      "url": "https://arxiv.org/abs/2612.04545",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.04545v1 Announce Type: new  Abstract: Much research and discourse norms on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent de",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "I'm Tired of Talking to AI",
+      "url": "https://orchidfiles.com/im-tired-of-ai-generated-answers/",
+      "source": "Hacker News",
+      "summary": "⭐ 2013 points | by theorchid | 💬 950 comments",
+      "published": "2026-05-27T10:43:25Z",
+      "category": "community"
     },
     {
-      "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
-      "url": "https://arxiv.org/abs/2612.04571",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.04571v1 Announce Type: new  Abstract: An LLM agent can report success even when a database update, shell command, or online purchase falls short of the user's request. We introduce TURF (Tr",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "I believe there are entire companies right now under AI psychosis",
+      "url": "https://twitter.com/mitchellh/status/2055380239711457578",
+      "source": "Hacker News",
+      "summary": "⭐ 2105 points | by reasonableklout | 💬 1272 comments",
+      "published": "2026-05-15T20:26:47Z",
+      "category": "community"
     },
     {
-      "title": "Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies",
-      "url": "https://arxiv.org/abs/2612.04367",
-      "source": "ArXiv (Machine Learning)",
-      "summary": "arXiv:2612.04367v1 Announce Type: new  Abstract: Preparing fMRI for foundation model training usually involves computationally expensive data cleaning and alignment steps, including nonlinear deformat",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "Local AI needs to be the norm",
+      "url": "https://unix.foo/posts/local-ai-needs-to-be-norm/",
+      "source": "Hacker News",
+      "summary": "⭐ 1903 points | by cylo | 💬 749 comments",
+      "published": "2026-05-10T17:19:28Z",
+      "category": "community"
     },
     {
-      "title": "MORS: Metric-ORthogonal Sparse Factorization for Loss-Aware LLM Compression",
-      "url": "https://arxiv.org/abs/2612.04379",
-      "source": "ArXiv (Machine Learning)",
-      "summary": "arXiv:2612.04379v1 Announce Type: new  Abstract: Sparse dictionary learning has shown advantages over SVD-based compression by providing a more flexible weight representation, yet loss-aware formulati",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "Google Chrome silently installs a 4 GB AI model on your device without consent",
+      "url": "https://www.thatprivacyguy.com/blog/chrome-silent-nano-install/",
+      "source": "Hacker News",
+      "summary": "⭐ 1755 points | by john-doe | 💬 1143 comments",
+      "published": "2026-05-05T07:34:55Z",
+      "category": "community"
     },
     {
-      "title": "Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting",
-      "url": "https://arxiv.org/abs/2612.04403",
-      "source": "ArXiv (Machine Learning)",
-      "summary": "arXiv:2612.04403v1 Announce Type: new  Abstract: A previous study found that fine-tuning a small open model for Qiskit-to-CUDA-Q translation ties a 4-shot prompt and that no model translated any of 27",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "Project Glasswing: Securing critical software for the AI era",
+      "url": "https://www.anthropic.com/glasswing",
+      "source": "Hacker News",
+      "summary": "⭐ 1541 points | by Ryan5453 | 💬 836 comments",
+      "published": "2026-04-07T18:09:34Z",
+      "category": "community"
     },
     {
-      "title": "Noise Is Cheap, Truncation Is Not: Retraining-Free Compression and Edge Deployment of a Transformer-to-Gradient-Boosting Emergency Triage Model under a Non-Inferiority Rule",
-      "url": "https://arxiv.org/abs/2612.04455",
-      "source": "ArXiv (Machine Learning)",
-      "summary": "arXiv:2612.04455v1 Announce Type: new  Abstract: Clinical NLP models are typically validated on decision quality alone; the runtime cost of that quality (latency, memory, energy) is rarely measured, y",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "Emotion concepts and their function in a large language model",
+      "url": "https://www.anthropic.com/research/emotion-concepts-function",
+      "source": "Hacker News",
+      "summary": "⭐ 191 points | by dnw | 💬 204 comments",
+      "published": "2026-04-04T06:30:25Z",
+      "category": "community"
     },
     {
-      "title": "Causally aware reinforcement learning agents for autonomous cyber defence",
-      "url": "https://arxiv.org/abs/2612.04458",
-      "source": "ArXiv (Machine Learning)",
-      "summary": "arXiv:2612.04458v1 Announce Type: new  Abstract: Artificial Intelligence (AI) is seen as a disruptive solution to the ever increasing security threats on network infrastructures. To automate the proce",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "Tinybox – A powerful computer for deep learning",
+      "url": "https://tinygrad.org/#tinybox",
+      "source": "Hacker News",
+      "summary": "⭐ 601 points | by albelfio | 💬 341 comments",
+      "published": "2026-03-21T20:08:37Z",
+      "category": "community"
     },
     {
-      "title": "LOCAL: Local-Curvature Advantage Logit Regression for Scalable Policy Optimization",
-      "url": "https://arxiv.org/abs/2612.04462",
-      "source": "ArXiv (Machine Learning)",
-      "summary": "arXiv:2612.04462v1 Announce Type: new  Abstract: Policy optimization should account for how parameter updates change the policy distribution rather than their magnitude in parameter space. Natural pol",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "Can I run AI locally?",
+      "url": "https://www.canirun.ai/",
+      "source": "Hacker News",
+      "summary": "⭐ 1520 points | by ricardbejarano | 💬 353 comments",
+      "published": "2026-03-13T12:46:10Z",
+      "category": "community"
     },
     {
-      "title": "What the Geometry of Good Models Tells Us",
-      "url": "https://arxiv.org/abs/2612.04475",
-      "source": "ArXiv (Machine Learning)",
-      "summary": "arXiv:2612.04475v1 Announce Type: new  Abstract: Practitioners using machine learning on noisy tabular data can often find simpler, more interpretable models with the same accuracy as black box models",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "Don't post generated/AI-edited comments. HN is for conversation between humans",
+      "url": "https://news.ycombinator.com/newsguidelines.html#generated",
+      "source": "Hacker News",
+      "summary": "⭐ 4229 points | by usefulposter | 💬 1668 comments",
+      "published": "2026-03-11T19:29:29Z",
+      "category": "community"
     },
     {
-      "title": "ShatterNet: Progress-Dependent Parameter Sharing for Multi-Agent Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.04531",
-      "source": "ArXiv (Machine Learning)",
-      "summary": "arXiv:2612.04531v1 Announce Type: new  Abstract: Parameter sharing (PS) is widely used in multi-agent reinforcement learning (MARL) for its sample efficiency and stability, but a fully shared policy c",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "Meta’s AI smart glasses and data privacy concerns",
+      "url": "https://www.svd.se/a/K8nrV4/metas-ai-smart-glasses-and-data-privacy-concerns-workers-say-we-see-everything",
+      "source": "Hacker News",
+      "summary": "⭐ 1448 points | by sandbach | 💬 809 comments",
+      "published": "2026-03-02T22:32:35Z",
+      "category": "community"
     },
     {
-      "title": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
-      "url": "https://arxiv.org/abs/2612.04365",
-      "source": "ArXiv (NLP)",
-      "summary": "arXiv:2612.04365v1 Announce Type: new  Abstract: Synthetic data now supplies much of the instruction tuning of language models, and it is usually written by another language model with the goal of sou",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "An AI agent published a hit piece on me",
+      "url": "https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me/",
+      "source": "Hacker News",
+      "summary": "⭐ 2346 points | by scottshambaugh | 💬 951 comments",
+      "published": "2026-02-12T16:23:24Z",
+      "category": "community"
     },
     {
-      "title": "Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish",
-      "url": "https://arxiv.org/abs/2612.04461",
-      "source": "ArXiv (NLP)",
-      "summary": "arXiv:2612.04461v1 Announce Type: new  Abstract: In Natural Language Processing, linguistic variation is frequently treated as noise to be normalised rather than an inherent characteristic of language",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "AWS CEO says using AI to replace junior staff is 'Dumbest thing I've ever heard'",
+      "url": "https://www.theregister.com/2025/08/21/aws_ceo_entry_level_jobs_opinion/",
+      "source": "Hacker News",
+      "summary": "⭐ 1697 points | by JustExAWS | 💬 744 comments",
+      "published": "2025-08-21T12:53:16Z",
+      "category": "community"
     },
     {
-      "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
-      "url": "https://arxiv.org/abs/2612.04520",
-      "source": "ArXiv (NLP)",
-      "summary": "arXiv:2612.04520v1 Announce Type: new  Abstract: Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creating dormant parameter banks inside",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "Andrej Karpathy: Software in the era of AI [video]",
+      "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ",
+      "source": "Hacker News",
+      "summary": "⭐ 1481 points | by sandslash | 💬 783 comments",
+      "published": "2025-06-19T00:33:21Z",
+      "category": "community"
     },
     {
-      "title": "Architectural Limits on Working Memory Make LLMs More Human-Like",
-      "url": "https://arxiv.org/abs/2612.04579",
-      "source": "ArXiv (NLP)",
-      "summary": "arXiv:2612.04579v1 Announce Type: new  Abstract: Large language models (LLMs) consistently outperform humans on tasks that strain working memory, a gap commonly attributed to their far larger working ",
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "category": "research"
+      "title": "Deep learning gets the glory, deep fact checking gets ignored",
+      "url": "https://rachel.fast.ai/posts/2025-06-04-enzyme-ml-fails/index.html",
+      "source": "Hacker News",
+      "summary": "⭐ 609 points | by chmaynard | 💬 153 comments",
+      "published": "2025-06-03T21:31:56Z",
+      "category": "community"
+    },
+    {
+      "title": "My AI skeptic friends are all nuts",
+      "url": "https://fly.io/blog/youre-all-nuts/",
+      "source": "Hacker News",
+      "summary": "⭐ 2356 points | by tabletcorry | 💬 2826 comments",
+      "published": "2025-06-02T21:09:53Z",
+      "category": "community"
     }
   ]
 }
