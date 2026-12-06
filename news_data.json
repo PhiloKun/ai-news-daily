@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T15:59:52.963537",
+  "updated_at": "2026-12-06T16:01:33.173014",
   "total": 100,
   "items": [
     {
@@ -59,18 +59,10 @@
       "category": "news"
     },
     {
-      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-      "source": "Wired",
-      "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
-      "published": "Wed, 02 Dec 2026 11:00:00 +0000",
-      "category": "news"
-    },
-    {
       "title": "Joint statement on transition to post-quantum cryptography",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "source": "OpenAI",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "published": "Wed, 02 Dec 2026 08:00:00 GMT",
       "category": "news"
     },
@@ -283,6 +275,38 @@
       "category": "news"
     },
     {
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "source": "Wired",
+      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "published": "Sun, 06 Dec 2026 12:00:00 +0000",
+      "category": "news"
+    },
+    {
+      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sun, 06 Dec 2026 11:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sun, 06 Dec 2026 10:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+      "url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sun, 06 Dec 2026 10:00:00 GMT",
+      "category": "news"
+    },
+    {
       "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
       "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
       "source": "Wired",
@@ -320,6 +344,14 @@
       "source": "InfoQ",
       "summary": "点击查看原文>",
       "published": "Sat, 05 Dec 2026 10:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "published": "Sat, 05 Dec 2026 09:00:00 GMT",
       "category": "news"
     },
     {
@@ -376,14 +408,6 @@
       "source": "OpenAI",
       "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
       "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "category": "news"
-    },
-    {
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "OpenAI",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "published": "Mon, 30 Nov 2026 00:00:00 GMT",
       "category": "news"
     },
     {
@@ -600,30 +624,6 @@
       "source": "开源中国",
       "summary": "NVIDIA 在 GTC DC 大会上发布了 Kyber Galaxy——一台专门为太空设计的 AI 超算。明年随 SpaceX 发射。 它是“地球版” Vera Rubin NVL72 机架的缩小版，跟 SpaceX 合作设计。体积大概是标准 Vera Rubin NVL72 的三分之一，装 72 颗 Rubin GPU 和 32 颗 Vera CPU，密度跟全尺寸版本一样。GPU 和 CPU 之间用 NVLink 和 NV...",
       "published": "Fri, 04 Dec 2026 10:28:29 +0800",
-      "category": "news"
-    },
-    {
-      "title": "re:Invent 2026 世界开发者说 EP 03 | 海外技术专家看中国 AI：他们关注什么，又有哪些疑问？",
-      "url": "https://www.infoq.cn/video/iiYfFUQGbbC5XI5LEa2x?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Fri, 04 Dec 2026 10:20:15 GMT",
-      "category": "news"
-    },
-    {
-      "title": "Grafana 13.3 新增共享仪表板变量和 Notebooks 功能",
-      "url": "https://www.infoq.cn/article/D0Gdap8SePLfUIJshgRJ?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Fri, 04 Dec 2026 10:00:00 GMT",
-      "category": "news"
-    },
-    {
-      "title": "StartLux-Decision 背后的后训练工程：RSI 实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/k3hGq2X5wUd0hSqpXJIR?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Fri, 04 Dec 2026 10:00:00 GMT",
       "category": "news"
     },
     {
