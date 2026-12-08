@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T20:21:38.131192",
+  "updated_at": "2026-12-08T19:12:04.300802",
   "total": 100,
   "items": [
     {
@@ -8,14 +8,6 @@
       "source": "Google AI",
       "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on",
       "published": "Wed, 18 Nov 2026 17:00:00 +0000",
-      "category": "news"
-    },
-    {
-      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-      "source": "Google AI",
-      "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
-      "published": "Wed, 11 Nov 2026 18:00:00 +0000",
       "category": "news"
     },
     {
@@ -32,22 +24,6 @@
       "source": "OpenAI",
       "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
       "published": "Wed, 02 Dec 2026 20:00:00 GMT",
-      "category": "news"
-    },
-    {
-      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-      "source": "Wired",
-      "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
-      "published": "Wed, 02 Dec 2026 19:38:13 +0000",
-      "category": "news"
-    },
-    {
-      "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-      "source": "Wired",
-      "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
-      "published": "Wed, 02 Dec 2026 16:53:30 +0000",
       "category": "news"
     },
     {
@@ -75,18 +51,18 @@
       "category": "news"
     },
     {
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "published": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "category": "news"
-    },
-    {
       "title": "Bringing dots to more people in ChatGPT",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "source": "OpenAI",
       "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "published": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
       "published": "Wed, 02 Dec 2026 00:00:00 GMT",
       "category": "news"
     },
@@ -107,12 +83,556 @@
       "category": "news"
     },
     {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "OpenAI",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "published": "Tue, 01 Dec 2026 16:30:00 GMT",
+      "title": "AI新时代 共建新生态丨2026昇腾开源软件大会将于12月12日在北京召开",
+      "url": "https://www.oschina.net/news/504146",
+      "source": "开源中国",
+      "summary": "Agentic AI时代，技术高速演进正在重塑开发范式，开源开放的软件成为驱动AI产业持续创新的关键动力。2026年12月12日，以“AI新时代 共建新生态”为主题的2026昇腾开源软件大会，将在北京中关村国际创新中心举办。本次大会将汇聚开源领域技术专家、产业伙伴与开发者，共同探讨AI软件开源发展趋势，深度拆解前沿技术与落地...",
+      "published": "Tue, 08 Dec 2026 19:26:06 +0800",
       "category": "news"
+    },
+    {
+      "title": "硬件就位，超高清画质怎么跟上？火山引擎为 PICO 注入 AI 画质增强“引擎”",
+      "url": "https://www.infoq.cn/article/iSXCj5Gk1wTTlZXIPPvi?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Tue, 08 Dec 2026 18:45:27 GMT",
+      "category": "news"
+    },
+    {
+      "title": "如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南",
+      "url": "https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Tue, 08 Dec 2026 18:33:56 GMT",
+      "category": "news"
+    },
+    {
+      "title": "FreeCAD 26.3 正式发布，未来将每年推出三个版本",
+      "url": "https://www.oschina.net/news/504145/freecad-26-3",
+      "source": "开源中国",
+      "summary": "开源 3D 建模软件 FreeCAD 近日发布了更新，版本号是 26.3。上一个版本是 1.1。 这不是跳过了 25 个大版本，是他们换了发布方案。发布说明里专门解释了这件事：「26.3 接在 1.1 之后，什么都没跳过，也什么都没改名。下一个版本会是 27.1。」 新的方案是每年发三个版本，版本号按日历年走。所以今年初的 1.1 之后是 26.3...",
+      "published": "Tue, 08 Dec 2026 18:26:19 +0800",
+      "category": "news"
+    },
+    {
+      "title": "700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
+      "url": "https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Tue, 08 Dec 2026 18:24:43 GMT",
+      "category": "news"
+    },
+    {
+      "title": "HashiCorp 遭大规模供应链攻击，官方签名凭证疑似失窃！恶意软件恐获有效签名",
+      "url": "https://www.infoq.cn/article/DbDBSiA5sPcs0VKL2Q0Y?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Tue, 08 Dec 2026 18:17:21 GMT",
+      "category": "news"
+    },
+    {
+      "title": "活动预告 | 灵玑 OS 开源开发者线下沙龙将于 12 月 11 日举行",
+      "url": "https://my.oschina.net/u/4806939/blog/19828603",
+      "source": "开源中国",
+      "summary": "12 月 11 日，2026 灵玑 OS 开源开发者线下沙龙将在京举行。现场将带来跨端记忆引擎、开源智能体基础框架两项技术分享，以及多 Agent 协同生态产业圆桌，集中呈现灵玑 OS 在智能体基础设施方面的技术探索。",
+      "published": "Tue, 08 Dec 2026 17:46:37 +0800",
+      "category": "news"
+    },
+    {
+      "title": "Linux 内核 TCP 端口被曝劫持漏洞，导致非特权用户也能接管",
+      "url": "https://www.oschina.net/news/504142/linux-kernel-tcp-port-hijack",
+      "source": "开源中国",
+      "summary": "12 月 7 日，Juan Agustin Niccolini 在 oss-security 邮件列表上公开了 Linux 内核 TCP 端口漏洞 CVE-2026-143532。 一句话概括：任何非特权用户、进程，或者沙箱里的应用，都能接管另一个进程正在用的 TCP 端口，并收走它的全部流量。 CVSS 7.8，High。 受影响的端口形状很具体：TCP、监听在 0.0.0.0、且没有同时监听 ...",
+      "published": "Tue, 08 Dec 2026 17:45:08 +0800",
+      "category": "news"
+    },
+    {
+      "title": "LibreOffice 下载量和受赠资金迎来历史性暴涨",
+      "url": "https://www.oschina.net/news/504141/record-number-of-downloads-and-donations-for-libreoffice",
+      "source": "开源中国",
+      "summary": "3 个月前推出的 LibreOffice 26.8 是该项目的一个重要转折点，该版本创造了 LibreOffice 历史上“发布首周下载量突破 100 万”的新纪录。 据介绍，7 月和 8 月，LibreOffice 月下载量已经逼近 400 万次。9 月稳稳地过了 450 万。10 月和 11 月到了 550 万，逼近 600 万关口。换算下来，过去六个月平均每周下载超过一百万...",
+      "published": "Tue, 08 Dec 2026 17:11:02 +0800",
+      "category": "news"
+    },
+    {
+      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+      "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "source": "Wired",
+      "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+      "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "category": "news"
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Tech Review",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokém",
+      "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "category": "news"
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "Google AI",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgr",
+      "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "category": "news"
+    },
+    {
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google AI",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose pe",
+      "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "category": "news"
+    },
+    {
+      "title": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+      "url": "https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Tue, 08 Dec 2026 16:44:41 GMT",
+      "category": "news"
+    },
+    {
+      "title": "Amodei怒怼“Anthropic两张皮” 质疑，Altman 奔走“传道”、疾呼“别发疯”",
+      "url": "https://www.infoq.cn/article/SK9DfNCf6Ph06yrSoG2D?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Tue, 08 Dec 2026 16:23:48 GMT",
+      "category": "news"
+    },
+    {
+      "title": "基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents",
+      "url": "https://www.infoq.cn/article/KwlDqLwzoZ5MhFhBcfy8?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Tue, 08 Dec 2026 16:19:46 GMT",
+      "category": "news"
+    },
+    {
+      "title": "Agent不下班，服务器不能只拼峰值：HPE ProLiant Gen13开始算“长期稳定+Token经济”",
+      "url": "https://www.infoq.cn/article/JQNQkMy5oOPLO8q1CjbH?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Tue, 08 Dec 2026 16:02:43 GMT",
+      "category": "news"
+    },
+    {
+      "title": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+      "url": "https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Tue, 08 Dec 2026 15:37:47 GMT",
+      "category": "news"
+    },
+    {
+      "title": "qKnow 智能体构建平台开源版 v2.4.5 发布：上线可视化系统配置，支持站点信息与品牌资源自定义",
+      "url": "https://www.oschina.net/news/504135",
+      "source": "开源中国",
+      "summary": "qKnow 智能体构建平台开源版 v2.4.5 正式发布。本次更新新增可视化系统配置页面，支持在线修改站点基础信息、备案信息及登录页和系统品牌素材，无需修改源码或重新打包，即可完成平台品牌自定义。 开源地址： https://gitee.com/qiantongtech/qKnow 01 系统配置：新增可视化配置页面 v2.4.5 新增可视化系统配置页面，将站...",
+      "published": "Tue, 08 Dec 2026 15:05:25 +0800",
+      "category": "news"
+    },
+    {
+      "title": "BBC、Zoom、宜家同时受波及？访客只打开网页，浏览器就可能加载恶意代码",
+      "url": "https://www.infoq.cn/article/CwlEZFgqNfjqqj4dtpzw?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Tue, 08 Dec 2026 15:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
+      "url": "https://www.infoq.cn/article/eKxYqr30hqcMN2NLGf2g?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Tue, 08 Dec 2026 15:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "使用Amazon Bedrock AgentCore可观察性优化生产代理",
+      "url": "https://www.infoq.cn/article/IZvINEkLzbW61GYEWYfR?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Tue, 08 Dec 2026 14:52:41 GMT",
+      "category": "news"
+    },
+    {
+      "title": "AGENTCOST02-BP02 通过高效的提示工程优化成本令牌消耗",
+      "url": "https://www.infoq.cn/article/GjsXfPHYx1ArQwQCmJix?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Tue, 08 Dec 2026 14:41:04 GMT",
+      "category": "news"
+    },
+    {
+      "title": "SQLite 最后一个“纯人类手搓”版本",
+      "url": "https://www.oschina.net/news/504134/the-last-human-release-of-sqlite",
+      "source": "开源中国",
+      "summary": "SQLite 数据库创始人 D. Richard Hipp 在 12 月 3 日接受采访那天，聊到一半报出了一个数字：那天早上他已经收到 13 份 bug 报告。有些日子十份，有些日子二十份，今年秋天有那么几次超过四十。而他的团队以前一天只处理三四个。 但现在大部分 bug 报告不是人类写的。 「十月中的时候出了点事情，我不知道是什么，」他说...",
+      "published": "Tue, 08 Dec 2026 14:22:29 +0800",
+      "category": "news"
+    },
+    {
+      "title": "从给人用到给 Agent 用，OpenCloudOS 如何重做 AI 时代的 OS？",
+      "url": "https://www.infoq.cn/article/m8S12ZOpLQAYHG1LZ7wE?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Tue, 08 Dec 2026 14:18:16 GMT",
+      "category": "news"
+    },
+    {
+      "title": "亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业",
+      "url": "https://www.infoq.cn/article/eMNgzOP0sk3s9ko8JONB?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Tue, 08 Dec 2026 14:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "🔥Jync 捷同 v2.7.0 发布：Kafka / RocketMQ 双向接入、ETL 工作流与开放集成",
+      "url": "https://www.oschina.net/news/504130",
+      "source": "开源中国",
+      "summary": "v2.7.0 是功能版：把消息队列做成完整的业务出口与事件源，新增可视化 ETL 工作流与面向外部平台的开放集成，同时带来 CDC 大事务自动抬升等稳定性改进。 新增 消息队列双角色：Kafka / RocketMQ 既可作事件目标（按行 JSON、主题模板、初始快照），也可作项目源把事件写回 JDBC / Redis ETL 工作流（DAG）：任务编排成有...",
+      "published": "Tue, 08 Dec 2026 12:25:18 +0800",
+      "category": "news"
+    },
+    {
+      "title": "我们开源了 MDSS：让 AI 连续写几十个界面也不走样",
+      "url": "https://www.oschina.net/news/504129",
+      "source": "开源中国",
+      "summary": "现在用 AI 写前端页面，单看效果其实已经挺好了，版面工整、配色现代，搭个新项目原型很快。 可一旦要在已经跑起来的线上产品里加新页面，事情就变了：AI 写好一个独立页面不难，难的是严格对齐已上线的产品。 大多数线上产品没有能让 AI 直接读取的完整设计库，把网址或截图丢进对话框，模型也只能凭印象重画 Logo、顶栏...",
+      "published": "Tue, 08 Dec 2026 11:48:58 +0800",
+      "category": "news"
+    },
+    {
+      "title": "AI 写的界面，为什么一眼就能认出来?",
+      "url": "https://www.oschina.net/news/504127/llm-ui-smell",
+      "source": "开源中国",
+      "summary": "有人拿电影打了个比方：电影最糟糕的东西是「没有动机的运镜」。你横移镜头穿过一个场景，最好是在跟着某个穿越场景的东西走，而那东西对故事重要。否则就只是「看我，我是个导演」的废话。一个不传达眩晕感的滑动变焦，只是导演在炫技。 同样的病已经感染了 AI 生成的软件。LLM 不停注入数字版的「没有动机的运镜」：为...",
+      "published": "Tue, 08 Dec 2026 11:42:31 +0800",
+      "category": "news"
+    },
+    {
+      "title": "AI 比我聪明了，然后呢？",
+      "url": "https://www.oschina.net/news/504125/ai-is-smarter-than-me",
+      "source": "开源中国",
+      "summary": "知名安全黑客 George Hotz 写了篇标题叫《AI is Now Smarter than Me》的文章。里面没有修饰，就一句话：GPT Astra 6.2 是他见过第一个在小规模代码上能超过自己的模型。 他给了三个具体证据，都很有说服力。 一是让所有模型做 10-411 课程第一周的作业，Astra 是唯一一个隐藏测试零失败的，而它的代码长度只有 Kimi、O...",
+      "published": "Tue, 08 Dec 2026 11:21:06 +0800",
+      "category": "news"
+    },
+    {
+      "title": "MiniMax 开源 MFlashKV，全国产 SSD 方案可降低约 99.4% 的成本",
+      "url": "https://www.oschina.net/news/504123/minimax-mflashkv",
+      "source": "开源中国",
+      "summary": "MiniMax M4 推理时最占显存的不是模型权重，是 KV Cache。上下文越长，这块内存涨得越凶，而且它得一直待在 HBM 里——HBM 是所有内存里最贵的那种。 MiniMax 开源了 MFlashKV，做的事很简单：把 KV Cache 的一部分搬到 NVMe SSD 上，让加速器直接读写。 官方给的数字是：全国产 SSD 方案可以降低约 99.4% 的成本。这个数...",
+      "published": "Tue, 08 Dec 2026 10:55:47 +0800",
+      "category": "news"
+    },
+    {
+      "title": "开源网络协议分析工具 Wireshark 5.0.0 发布",
+      "url": "https://www.oschina.net/news/504122/wireshark-5-0-0",
+      "source": "开源中国",
+      "summary": "Wireshark 5.0 在 12 月正式发布了，这个版本没什么惊天动地的大功能，但有一件事值得说：它把「配置」这件事真正做成了树。 配置档（profile）现在可以嵌套了。一个配置档能继承父配置档的条目，也能继承同名全局配置档的条目。着色规则、标记规则、Decode As、保存的过滤器、过滤器宏，以及过滤器按钮、I/O 图表、绘图...",
+      "published": "Tue, 08 Dec 2026 10:37:13 +0800",
+      "category": "news"
+    },
+    {
+      "title": "Skyeye 云企业级 AI + 零代码智能制造系统 - v4.2.1 发布",
+      "url": "https://www.oschina.net/news/504121",
+      "source": "开源中国",
+      "summary": "Skyeye 云企业级AI+零代码智能制造，智能制造一体化，采用 SpringBoot+ UNI-APP + Ant Design Vue 的零代码平台开发模式。包含 100 多种电子流程，CRM、PM、ERP、MES、ADM、OA、EHR、AI、项目、商城、财务、多班次考勤、薪资、招聘、云售后、论坛、问卷、报表设计、工作流、Saas 等功能。打造全网首套零代码、AI应用最广...",
+      "published": "Tue, 08 Dec 2026 09:20:52 +0800",
+      "category": "news"
+    },
+    {
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "source": "Wired",
+      "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+      "published": "Tue, 08 Dec 2026 08:53:06 +0000",
+      "category": "news"
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "published": "Tue, 08 Dec 2026 05:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "星奈 Sena Prompt Pet v2.2.1 发布：修复路由问题，五套皮肤回归，官方免费中转内置",
+      "url": "https://www.oschina.net/news/504120",
+      "source": "开源中国",
+      "summary": "星奈 Sena Prompt Pet 发布 v2.2.1，修复了 v2.2.0 撤回的提示词自动角色路由问题（多模态/视频编辑任务不再被误判到文生视频）。 本版更新： 修复自动角色路由误判；装过 v2.2.0 的用户请覆盖安装 v2.2.1，设置和数据保留。 五套皮肤全部回归：星月学院、青瓷云鹤、锦鲤灯会、山海星图、草莓甜心，每套带专属道具和舞蹈...",
+      "published": "Tue, 08 Dec 2026 00:59:45 +0800",
+      "category": "news"
+    },
+    {
+      "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+      "url": "https://arxiv.org/abs/2612.08011",
+      "source": "ArXiv (AI)",
+      "summary": "arXiv:2612.08011v1 Announce Type: new  Abstract: An agent can return a plausible answer after a tool failure, a mismatched result, or an incomplete execution path. Outcome-only evaluation hides these ",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "State Tokens for Learning Agents: Steering Values After Training",
+      "url": "https://arxiv.org/abs/2612.08012",
+      "source": "ArXiv (AI)",
+      "summary": "arXiv:2612.08012v1 Announce Type: new  Abstract: State tokens are special tokens whose semantics are propositions about the model's relation to the task - epistemic (ABSTAIN: unanswerable-for-me), eva",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+      "url": "https://arxiv.org/abs/2612.08013",
+      "source": "ArXiv (AI)",
+      "summary": "arXiv:2612.08013v1 Announce Type: new  Abstract: Recruitment professionals increasingly rely on cloud-based LLMs to screen candidate resumes, but transmitting resumes containing Personally Identifiabl",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "Answer Set Programs with Intensional Functions and Aggregates",
+      "url": "https://arxiv.org/abs/2612.08207",
+      "source": "ArXiv (AI)",
+      "summary": "arXiv:2612.08207v1 Announce Type: new  Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches. W",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+      "url": "https://arxiv.org/abs/2612.08225",
+      "source": "ArXiv (AI)",
+      "summary": "arXiv:2612.08225v1 Announce Type: new  Abstract: In November 2026 Levent Alp\\\"oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines. ",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+      "url": "https://arxiv.org/abs/2612.08227",
+      "source": "ArXiv (AI)",
+      "summary": "arXiv:2612.08227v1 Announce Type: new  Abstract: As large language model (LLM) powered agents increasingly rely on external tools, should the tools for a dedicated service be exposed directly to the c",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "A Common Decomposition of Errors in User Simulation",
+      "url": "https://arxiv.org/abs/2612.08240",
+      "source": "ArXiv (AI)",
+      "summary": "arXiv:2612.08240v1 Announce Type: new  Abstract: Simulated users are increasingly used to evaluate and train interactive systems. Their trustworthiness is usually reported as a single ``human-likeness",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
+      "url": "https://arxiv.org/abs/2612.08245",
+      "source": "ArXiv (AI)",
+      "summary": "arXiv:2612.08245v1 Announce Type: new  Abstract: Generative AI can translate verbal descriptions of optimization problems into mathematical formulations, write solver code, and explain resulting solut",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "Context-Enriched Graph Neural Networks for EV Charging Station Energy Demand Forecasting",
+      "url": "https://arxiv.org/abs/2612.07986",
+      "source": "ArXiv (Machine Learning)",
+      "summary": "arXiv:2612.07986v1 Announce Type: new  Abstract: Efficient management of electric vehicle charging station (EVCS) networks is essential to ensure grid stability and sustainable urban mobility. Accurat",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "Robust Interpretable Learning via a Single Optimal Classification Tree Trained Across Bagged Samples",
+      "url": "https://arxiv.org/abs/2612.07988",
+      "source": "ArXiv (Machine Learning)",
+      "summary": "arXiv:2612.07988v1 Announce Type: new  Abstract: Decision trees are among the most interpretable classifiers, offering transparent reasoning that practitioners can explain. Classical methods such as C",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "Adaptive Randomized Smoothing with Certified Robustness for Mitigating Tabular Adversarial Attacks",
+      "url": "https://arxiv.org/abs/2612.07991",
+      "source": "ArXiv (Machine Learning)",
+      "summary": "arXiv:2612.07991v1 Announce Type: new  Abstract: Deep learning models for tabular classification remain susceptible to adversarial perturbations: small, structured changes to input features that can i",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "ZIGAT-MAE: A Context-Conditioned Zero-Inflated Graph Attention Network with Masked Autoencoders for Spatio-Temporal Urban Crime-Risk Forecasting",
+      "url": "https://arxiv.org/abs/2612.07993",
+      "source": "ArXiv (Machine Learning)",
+      "summary": "arXiv:2612.07993v1 Announce Type: new  Abstract: Predicting urban crime struggles with zero-inflated sparsity, rigid spatial grids, and heterogeneous data reliability. We introduce ZIGAT-MAE, a contex",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "Taming the Long Tail in Federated Crop Disease Diagnosis: Adaptive-Threshold Semi-Supervised Learning Under Extreme Non-IID Heterogeneity",
+      "url": "https://arxiv.org/abs/2612.07996",
+      "source": "ArXiv (Machine Learning)",
+      "summary": "arXiv:2612.07996v1 Announce Type: new  Abstract: Federated learning (FL) offers a privacy-preserving pathway to collaborative crop disease diagnosis across geographically distributed farms, yet real a",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "Adaptive Curriculum Learning with Difficulty-Conditioned Entropy Regularization for RL Fine-Tuning of Large Language Models",
+      "url": "https://arxiv.org/abs/2612.08005",
+      "source": "ArXiv (Machine Learning)",
+      "summary": "arXiv:2612.08005v1 Announce Type: new  Abstract: Reinforcement learning (RL) fine-tuning has been shown to significantly improve reasoning capabilities of large language models (LLMs). However, during",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "A Temporal Concept Bottleneck Model for Interpretable Early Warning of Sepsis",
+      "url": "https://arxiv.org/abs/2612.08008",
+      "source": "ArXiv (Machine Learning)",
+      "summary": "arXiv:2612.08008v1 Announce Type: new  Abstract: Most sepsis early-warning models on the PhysioNet/CinC 2019 benchmark are black boxes, and the ones that carry an explanation use post-hoc methods (SHA",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "Fast, Data-driven Congestion Management using Phase-shifting Transformers",
+      "url": "https://arxiv.org/abs/2612.08029",
+      "source": "ArXiv (Machine Learning)",
+      "summary": "arXiv:2612.08029v1 Announce Type: new  Abstract: Congestion is a growing challenge in modern transmission power grids. Phase-shifting transformers (PSTs) offer a cost-effective means to redirect power",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
+      "url": "https://arxiv.org/abs/2612.07999",
+      "source": "ArXiv (NLP)",
+      "summary": "arXiv:2612.07999v1 Announce Type: new  Abstract: Multi-modal image generation models are increasingly evaluated by vision-language model (VLM) judges that score the alignment between a generated image",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "Semantic Relatedness measurement from Wikipedia & WordNet using modified Normalized Google Distance",
+      "url": "https://arxiv.org/abs/2612.08000",
+      "source": "ArXiv (NLP)",
+      "summary": "arXiv:2612.08000v1 Announce Type: new  Abstract: Many applications in natural language processing require semantic relatedness between words to be quantified. Existing WordNet based approaches fail in",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution",
+      "url": "https://arxiv.org/abs/2612.08167",
+      "source": "ArXiv (NLP)",
+      "summary": "arXiv:2612.08167v1 Announce Type: new  Abstract: Reinforcement learning with verifiable rewards (RLVR) improves the reasoning capabilities of large language models through outcome-based supervision an",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa",
+      "url": "https://arxiv.org/abs/2612.08248",
+      "source": "ArXiv (NLP)",
+      "summary": "arXiv:2612.08248v1 Announce Type: new  Abstract: Because household surveys cover Africa sparsely, researchers have started using satellites, language models, and web agents to estimate local health an",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "Corpora Generation for Urdu Grammatical Error Correction",
+      "url": "https://arxiv.org/abs/2612.08272",
+      "source": "ArXiv (NLP)",
+      "summary": "arXiv:2612.08272v1 Announce Type: new  Abstract: Grammatical Error Correction (GEC) for Urdu remains an under-researched area due to the lack of annotated datasets. This paper addresses the challenge ",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
+      "url": "https://arxiv.org/abs/2612.08318",
+      "source": "ArXiv (NLP)",
+      "summary": "arXiv:2612.08318v1 Announce Type: new  Abstract: Skill optimizers use run feedback to refine the instructions and scripts a coding agent loads before a task. Agentic search over edits is expected to o",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "prompt2adapter: From a Task Description to a System 1.5 Adapter",
+      "url": "https://arxiv.org/abs/2612.08325",
+      "source": "ArXiv (NLP)",
+      "summary": "arXiv:2612.08325v1 Announce Type: new  Abstract: We present prompt2adapter, a system that turns a task's description and a handful of labeled examples into a LoRA and an activated LoRA on the model an",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "Programmatic Inference: Compiling Language-Model Requests into Self-Verifying Programs",
+      "url": "https://arxiv.org/abs/2612.08326",
+      "source": "ArXiv (NLP)",
+      "summary": "arXiv:2612.08326v1 Announce Type: new  Abstract: Conventional language-model inference treats each request as a single answer-generation task, making it difficult to verify individual requirements, lo",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "EgoRecall: 3D Visual Grounding from Streaming Egocentric Observations",
+      "url": "https://arxiv.org/abs/2612.08017",
+      "source": "ArXiv (Computer Vision)",
+      "summary": "arXiv:2612.08017v1 Announce Type: new  Abstract: We introduce streaming egocentric 3D visual grounding, where an agent resolves referring expressions using only the partial observation history availab",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "Beyond the Visible: Learning Dense 4D Motion in Contact-Rich Deformable Worlds",
+      "url": "https://arxiv.org/abs/2612.08018",
+      "source": "ArXiv (Computer Vision)",
+      "summary": "arXiv:2612.08018v1 Announce Type: new  Abstract: Predicting 4D dynamics of deformable objects from vision is limited by datasets lacking dense volumetric motion labels and by point-based methods that ",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "Decoupled Semantic Transport and Canonical Evidence Consensus for Training-Free Open-Vocabulary Segmentation",
+      "url": "https://arxiv.org/abs/2612.08022",
+      "source": "ArXiv (Computer Vision)",
+      "summary": "arXiv:2612.08022v1 Announce Type: new  Abstract: Open-vocabulary semantic segmentation requires a model to assign dense labels from a vocabulary that can be specified after pretraining. Although CLIP ",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "SplatSound: Synchronized Audio-Visual Scenes with 3D Gaussian Splatting",
+      "url": "https://arxiv.org/abs/2612.08116",
+      "source": "ArXiv (Computer Vision)",
+      "summary": "arXiv:2612.08116v1 Announce Type: new  Abstract: 3D Gaussian Splatting (3DGS) reconstructs photorealistic scenes from ordinary video but does not provide spatial audio. Rendering moving sound sources ",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "Interpreting and Steering Visual Tokens through the Verbal Workspace of Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.08118",
+      "source": "ArXiv (Computer Vision)",
+      "summary": "arXiv:2612.08118v1 Announce Type: new  Abstract: Interpretability tools read and steer language models in their own vocabulary, but the visual tokens of vision-language models (VLMs) have remained opa",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "GeoSem4D: Enhancing Spatiotemporal Collaborative Multi-Agent Perception via Geometry-Semantic Evidence",
+      "url": "https://arxiv.org/abs/2612.08119",
+      "source": "ArXiv (Computer Vision)",
+      "summary": "arXiv:2612.08119v1 Announce Type: new  Abstract: Collaborative multi-agent perception integrates complementary observations for 3D detection and tracking, yet incomplete spatial grounding and unreliab",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "Can Multimodal LLMs Predict Rapid Intensification? A Leakage-Controlled Zero-Shot Benchmark for Tropical Cyclones",
+      "url": "https://arxiv.org/abs/2612.08120",
+      "source": "ArXiv (Computer Vision)",
+      "summary": "arXiv:2612.08120v1 Announce Type: new  Abstract: Rapid intensification (RI), defined as an increase of at least 30 knots (kt) in the maximum sustained wind of a tropical cyclone between time t and tim",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
+    },
+    {
+      "title": "BRAID: Band-Gate Routed Attention with Interleaved Detail for Affordable Video Diffusion Transformers",
+      "url": "https://arxiv.org/abs/2612.08121",
+      "source": "ArXiv (Computer Vision)",
+      "summary": "arXiv:2612.08121v1 Announce Type: new  Abstract: Exact self-attention is the computational bottleneck of video diffusion transformers: its cost grows quadratically with the spatiotemporal token sequen",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "category": "research"
     },
     {
       "title": "Building the next cognitive network",
@@ -160,14 +680,6 @@
       "source": "Google AI",
       "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch t",
       "published": "Thu, 19 Nov 2026 17:00:00 +0000",
-      "category": "news"
-    },
-    {
-      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-      "source": "Google AI",
-      "summary": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI",
-      "published": "Thu, 12 Nov 2026 18:00:00 +0000",
       "category": "news"
     },
     {
@@ -267,30 +779,6 @@
       "category": "news"
     },
     {
-      "title": "Termexo v0.21.5 发布，新增手机远程终端图片粘贴与上传进度",
-      "url": "https://www.oschina.net/news/504085",
-      "source": "开源中国",
-      "summary": "Termexo 是一个开源的本地 AI 编程终端工作台，可以把 Codex CLI、Claude Code 等会话集中在同一工作区，离开电脑后也能通过手机继续操作。v0.21.5 改进了多终端切换和远程交互。 终端切换器可以搜索标签，悬停时放大当前卡片并预览近期输出。靠近边缘时，列表会滑动，露出被遮住的卡片，方便先确认内容再切换。终端里的...",
-      "published": "Sun, 06 Dec 2026 20:59:45 +0800",
-      "category": "news"
-    },
-    {
-      "title": "星甘StarGantt上线自定义日历：排期终于按自己的日子算了",
-      "url": "https://www.oschina.net/news/504084",
-      "source": "开源中国",
-      "summary": "做项目排期的人，大概率都踩过工期计算的坑： 任务写 10 天工期，到底算 10 个自然日，还是实打实的 10 个工作日？团队周六明明要上班，工具还默认周末休息，算出来的工期直接被无端拉长；遇上调休补班，系统识别不到，进度平白无故多出来一天。其实不是排期工具算法不行，核心问题在于，“工作日” 这件事，每个团队标准...",
-      "published": "Sun, 06 Dec 2026 20:56:40 +0800",
-      "category": "news"
-    },
-    {
-      "title": "Apache Casbin 发布 AI Agent 零信任授权白皮书",
-      "url": "https://www.oschina.net/news/504081",
-      "source": "开源中国",
-      "summary": "Apache Casbin 社区发布白皮书《Zero Trust Authorization for AI Agents》，面向安全负责人和架构师，讨论 AI Agent 进入生产后如何用零信任的方法做授权。 白皮书认为，Agent 在运行时自己决定调用哪些工具、带什么参数，而影响它决定的文本可能来自用户、网页、邮件、共享文档、其他工具的输出或其他 Agent。Agent 不...",
-      "published": "Sun, 06 Dec 2026 18:48:22 +0800",
-      "category": "news"
-    },
-    {
       "title": "Tidal Is Building a Safe Haven From AI Music Slop",
       "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
       "source": "Wired",
@@ -313,494 +801,6 @@
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "published": "Sat, 05 Dec 2026 09:00:00 GMT",
       "category": "news"
-    },
-    {
-      "title": "Verre 0.6.0 发布，降低空闲占用并支持手机推送",
-      "url": "https://www.oschina.net/news/504076",
-      "source": "开源中国",
-      "summary": "开源 AI 编程命令行客户端 Verre 于 12 月 4 日发布 0.5.6 和 0.6.0。Verre 基于 Rust 和系统原生 WebView（Tauri 2），可在同一窗口使用本机已安装并登录的 Codex、Claude Code 等编程代理，也支持自定义 ACP 工具。Verre 不注入系统提示词或 MCP，可在「原始日志」中查看底层通信。 0.6.0 主要更新 降低后台占用。后台...",
-      "published": "Sat, 05 Dec 2026 06:58:11 +0800",
-      "category": "news"
-    },
-    {
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "source": "MIT Tech Review",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the Universi",
-      "published": "Mon, 30 Nov 2026 18:19:07 +0000",
-      "category": "news"
-    },
-    {
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "source": "Google AI",
-      "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-      "published": "Mon, 30 Nov 2026 17:00:00 +0000",
-      "category": "news"
-    },
-    {
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "source": "MIT Tech Review",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical b",
-      "published": "Mon, 30 Nov 2026 16:40:30 +0000",
-      "category": "news"
-    },
-    {
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "source": "Google AI",
-      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopp",
-      "published": "Mon, 30 Nov 2026 15:00:00 +0000",
-      "category": "news"
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "category": "news"
-    },
-    {
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "source": "Google AI",
-      "summary": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
-      "published": "Mon, 23 Nov 2026 17:00:00 +0000",
-      "category": "news"
-    },
-    {
-      "title": "New Ask Maps features to help with holiday travel and prep",
-      "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-      "source": "Google AI",
-      "summary": "tbd",
-      "published": "Mon, 16 Nov 2026 14:00:00 +0000",
-      "category": "news"
-    },
-    {
-      "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
-      "url": "https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Mon, 07 Dec 2026 19:00:32 GMT",
-      "category": "news"
-    },
-    {
-      "title": "技术为刃、巅峰突围：2026 CANN挑战赛收官亮底牌",
-      "url": "https://www.oschina.net/news/504116",
-      "source": "开源中国",
-      "summary": "12月5日，由CANN开源社区主办、南京大学承办的2026 CANN挑战赛全国总决赛正式收官。作为面向高校学子的底层AI技术盛会，本届赛事旨在将前沿产业课题引入校园，打通产学研壁垒，培育兼具算法能力与硬件思维的CANN开发者。这不仅是一场技术的巅峰较量，更是国内开源生态与基础软件人才培养的深度融合。活动当天，南京大学C...",
-      "published": "Mon, 07 Dec 2026 18:51:34 +0800",
-      "category": "news"
-    },
-    {
-      "title": "传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机",
-      "url": "https://www.infoq.cn/article/SEhzbqQTrFFr9wiW5OIu?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Mon, 07 Dec 2026 18:50:17 GMT",
-      "category": "news"
-    },
-    {
-      "title": "从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察",
-      "url": "https://www.infoq.cn/article/jKU9MO29OZJRYs9HGfLs?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Mon, 07 Dec 2026 18:32:58 GMT",
-      "category": "news"
-    },
-    {
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "source": "MIT Tech Review",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult mat",
-      "published": "Mon, 07 Dec 2026 18:28:21 +0000",
-      "category": "news"
-    },
-    {
-      "title": "叶军（不穷）的创业构思、待办、未来策略，以及8个值得追的问题",
-      "url": "https://www.infoq.cn/article/dpjZgrKQoOKHIxLmI6y1?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Mon, 07 Dec 2026 18:16:42 GMT",
-      "category": "news"
-    },
-    {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "Google AI",
-      "summary": "Abstract intersecting boxes",
-      "published": "Mon, 07 Dec 2026 18:00:00 +0000",
-      "category": "news"
-    },
-    {
-      "title": "IvorySQL 6.0 发布：15 天跟进 PG 19，实时分析新突破，Oracle 兼容再进阶",
-      "url": "https://www.oschina.net/news/504115",
-      "source": "开源中国",
-      "summary": "导语 2026 年 12 月 4 日，IvorySQL 社区正式发布 IvorySQL 6.0。IvorySQL 是由瀚高软件发起、开放原子开源基金会支持的开源数据库项目，基于 PostgreSQL 构建，并提供 Oracle 兼容能力。 IvorySQL 6.0 版本将内核升级至 PostgreSQL 19，同时进一步提升了上游版本跟进与发布效率，将大版本发布时效缩短至上游版本发布后的...",
-      "published": "Mon, 07 Dec 2026 17:19:00 +0800",
-      "category": "news"
-    },
-    {
-      "title": "微软开源 Freehand，把 Agent 运行框架砍到只剩一个 bash",
-      "url": "https://www.oschina.net/news/504114",
-      "source": "开源中国",
-      "summary": "微软最近开源的 Freehand 是一个 agent harness（智能体运行框架），它做的事情可以用一句话说完：把决定权全交给模型。README 里的对照表列得很清楚——常规 harness 用长系统提示词规定策略、铺几十个预制工具、靠固定阈值决定什么事该忘；Freehand 只给一段纯描述性的运行环境说明、一个 bash，然后让模型自己决定其余...",
-      "published": "Mon, 07 Dec 2026 16:59:04 +0800",
-      "category": "news"
-    },
-    {
-      "title": "DBCart V5.0.0 多语言跨境商城发布｜一家独立站，经营多个海外市场",
-      "url": "https://www.oschina.net/news/504113",
-      "source": "开源中国",
-      "summary": "同一款商品，在美国店面用英文介绍、以美元定价，在日本店面用日文介绍、以日元定价。两地买家看到各自市场的商品与配送选项，商家在同一个后台管理商品、库存和订单。 DBCart官网：https://dbcart.loongdom.cn DBCart V5.0.0 是面向出海品牌、外贸零售商和跨境卖家的多语言跨境商城系统。 新版支持私有化部署，商家可以...",
-      "published": "Mon, 07 Dec 2026 16:49:53 +0800",
-      "category": "news"
-    },
-    {
-      "title": "从真实 Agent 负载到超节点推理：M890 优化与 ASpeed 集群协同｜AICon北京",
-      "url": "https://www.infoq.cn/article/DMgUaQlAwmMqi3F2mBsp?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Mon, 07 Dec 2026 16:39:27 GMT",
-      "category": "news"
-    },
-    {
-      "title": "2 万张国产 GPU 交进同一个集群，摩尔线程刷新单体交付纪录",
-      "url": "https://www.infoq.cn/article/OXk09PQ9asoIvv8BVrGB?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Mon, 07 Dec 2026 16:25:58 GMT",
-      "category": "news"
-    },
-    {
-      "title": "Self-Evolving Agents 的底座：蚂蚁集团 Ontology 的设计与实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/XKYhZhNd38LmuH0kepuk?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Mon, 07 Dec 2026 16:25:18 GMT",
-      "category": "news"
-    },
-    {
-      "title": "缓存从“可选”走向“推荐默认”：Next.js 16.4 为 17 铺路",
-      "url": "https://www.infoq.cn/article/afl2A0B3rOfQhBHYWBDZ?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Mon, 07 Dec 2026 16:00:00 GMT",
-      "category": "news"
-    },
-    {
-      "title": "当物理世界由模型推演，仿真迎来全新范式｜解析物原科技 TensorOrbit",
-      "url": "https://www.infoq.cn/article/ju8sOzNkWTcT4AKELt0c?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Mon, 07 Dec 2026 15:51:50 GMT",
-      "category": "news"
-    },
-    {
-      "title": "AI 写代码越来越快，真正的交付到底卡在哪里？| 直播回顾",
-      "url": "https://www.infoq.cn/article/tuGDftFkQW34dzqhZhYF?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Mon, 07 Dec 2026 15:51:27 GMT",
-      "category": "news"
-    },
-    {
-      "title": "把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践",
-      "url": "https://www.infoq.cn/article/Lo0V8Aefb8ofVGeE6lrZ?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Mon, 07 Dec 2026 15:47:10 GMT",
-      "category": "news"
-    },
-    {
-      "title": "Personal Agent 的下一站是人身上：认知共生体需要怎样的系统架构",
-      "url": "https://www.infoq.cn/article/FCT0EP1AoKt8ELKeU8Dz?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Mon, 07 Dec 2026 15:29:27 GMT",
-      "category": "news"
-    },
-    {
-      "title": "Linux 5.x 系列内核“退役”，但遗留了两千多个 CVE",
-      "url": "https://www.oschina.net/news/504111/linux-kernel-5-x-eol",
-      "source": "开源中国",
-      "summary": "Linux 稳定版内核维护者 Greg Kroah-Hartman 在 12 月 1 日提交了一个 commit，标题是「Mark 5.10 and 5.15 as end-of-life」。提交信息里那句告别话说得很轻：「它们跑得不错，但大家现在应该转向一个『现代』版本了。」 接着他给了理由，是一串数字： 「就此刻而言，最后一批 5.15.y 和 5.10.y 内核发布里，它们的树中...",
-      "published": "Mon, 07 Dec 2026 15:25:15 +0800",
-      "category": "news"
-    },
-    {
-      "title": "印度码农神话破灭？AI逼停20年“免学费包分配”软件学院：他们找不到工作了",
-      "url": "https://www.infoq.cn/article/LmMG95V1p5ucrUUhJ5xi?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Mon, 07 Dec 2026 15:21:31 GMT",
-      "category": "news"
-    },
-    {
-      "title": "给智能体换模型，不如让更强的 AI 来找错？微软让 AI 提修改建议，人来决定能否上线",
-      "url": "https://www.infoq.cn/article/6yQc86C4VHFyKslcfzOg?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Mon, 07 Dec 2026 15:00:00 GMT",
-      "category": "news"
-    },
-    {
-      "title": "DBPanel 1.1.7 发布，支持 Git 原子发布网站和 DBCart 5.0 极速安装",
-      "url": "https://www.oschina.net/news/504108",
-      "source": "开源中国",
-      "summary": "2026 年 12 月 7 日，珑大面板 DBPanel 发布 1.1.7。DBPanel 是面向 Ubuntu 和 Debian 的免费服务器管理面板，可集中管理网站、数据库、备份和安全防护。本次更新开放 DBCart 5.0 极速安装，支持从 Git 仓库发布网站，并优化多文件部署和 Laravel 调度记录。 从 Git 仓库原子发布网站 DBPanel 支持 GitHub、GitLab、Git...",
-      "published": "Mon, 07 Dec 2026 14:58:04 +0800",
-      "category": "news"
-    },
-    {
-      "title": "Pinecone 让 PostgreSQL 边搜边筛，开发者追问：租户数据量差这么多，召回率还能稳住吗？",
-      "url": "https://www.infoq.cn/article/IFcdWOvHjm4UujahmcKs?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Mon, 07 Dec 2026 14:00:00 GMT",
-      "category": "news"
-    },
-    {
-      "title": "Lisp 机器拒绝被历史遗忘",
-      "url": "https://www.oschina.net/news/504106/lisp-machines-the-parentheses-of-history",
-      "source": "开源中国",
-      "summary": "11 月 30 日，波兰开发者 Paweł Lasek 公开了一个模拟器，目标硬件是 Symbolics XL1200——一台 1980 年代的单用户 Lisp 工作站。项目网页顶上盖了个假橡皮图章： 「Yes, it&apos;s coded by AI / RUNAWAY EXPERIMENT / Started as a weekend test • Got out of hand」 用 LLM 写代码去模拟一台为符号 AI 造的机器，这个组合...",
-      "published": "Mon, 07 Dec 2026 13:58:16 +0800",
-      "category": "news"
-    },
-    {
-      "title": "微软发布语音识别模型 MAI Transcribe 2.5",
-      "url": "https://www.oschina.net/news/504105/microsoft-mai-transcribe-2-5",
-      "source": "开源中国",
-      "summary": "微软旗下语音识别模型 MAI Transcribe 2.5 已正式发布，几个数字摆在一起有点不讲道理：一小时音频六秒内处理完，10000 个自定义关键词，65 种语言，每小时音频 0.10 美元——算下来一分钟音频六分钱。 价格和前代一样没涨。前代 MAI Transcribe 2 是 9 月 3 日发的，当时打的就是「最快、最准、最便宜」这张牌。这次微软...",
-      "published": "Mon, 07 Dec 2026 11:44:51 +0800",
-      "category": "news"
-    },
-    {
-      "title": "🔥ApiGo接口发布平台 v5.6.1 发布",
-      "url": "https://www.oschina.net/news/504104",
-      "source": "开源中国",
-      "summary": "ApiGo（apigo.cn） 是一款基于 AI 技术的企业级低代码 API 开发与治理平台。 通过 AI 办公智能体使用自然语言对话即可将数据变成标准 REST API 和MCP服务， 实现从设计、开发到运维的全生命周期AI智能化管理。支持WorkBuddy、千问办公、豆包等AI办公平台MCP接入。平台内置支持多数据源（mysql、oracle 、postgresql、Kin...",
-      "published": "Mon, 07 Dec 2026 11:36:21 +0800",
-      "category": "news"
-    },
-    {
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "source": "MIT Tech Review",
-      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worri",
-      "published": "Mon, 07 Dec 2026 11:21:08 +0000",
-      "category": "news"
-    },
-    {
-      "title": "Anthropic 和 OpenAI 就密码学领域最新进展发表联合声明",
-      "url": "https://www.oschina.net/news/504102/anthropic-openai-joint-statement-cryptography",
-      "source": "开源中国",
-      "summary": "Anthropic 和 OpenAI 在 12 月 5 日发了一份联合声明。措辞很克制，但底下的事不小：两家在测试未发布模型时，各自独立发现保护互联网的某些密码学存在弱点。 要点是这几句：弱点出在底层数学里，一直就存在；不影响 NIST 的后量子标准；对公众不是即时威胁。 两家立刻报了美国政府，之后一直紧密配合，包括在披露什么、...",
-      "published": "Mon, 07 Dec 2026 11:14:48 +0800",
-      "category": "news"
-    },
-    {
-      "title": "SmartCall v2.1.0发布 VoxLock防旁人打断 AI通话只响应主叫",
-      "url": "https://www.oschina.net/news/504101",
-      "source": "开源中国",
-      "summary": ":book: 项目简介 SmartCall 是一套基于 AI 大模型 + Asterisk 通信引擎 + 实时音频链路构建的新一代开源 AI 语音通话框架。 音频链路：通话音频经 Asterisk AudioSocket 直达独立 Python Agent，完成 ASR → LLM → TTS 的全双工对话；Java 侧专注呼叫控制、会话编排与业务集成，延迟更低、并发更强。 引入依赖、声明一个...",
-      "published": "Mon, 07 Dec 2026 10:57:09 +0800",
-      "category": "news"
-    },
-    {
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "url": "https://arxiv.org/abs/2612.06323",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.06323v1 Announce Type: new  Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts t",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-      "url": "https://arxiv.org/abs/2612.06327",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.06327v1 Announce Type: new  Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence d",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "url": "https://arxiv.org/abs/2612.06334",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.06334v1 Announce Type: new  Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow com",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "OwnPI: Your Own Principal Investigator",
-      "url": "https://arxiv.org/abs/2612.06341",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.06341v1 Announce Type: new  Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains ch",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-      "url": "https://arxiv.org/abs/2612.06345",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.06345v1 Announce Type: new  Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mas",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
-      "url": "https://arxiv.org/abs/2612.06351",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.06351v1 Announce Type: new  Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightf",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
-      "url": "https://arxiv.org/abs/2612.06375",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.06375v1 Announce Type: new  Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Rel",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
-      "url": "https://arxiv.org/abs/2612.06379",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.06379v1 Announce Type: new  Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Pred",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "Mixture-of-Chains: Learning Causal Graphs from Human Knowledge",
-      "url": "https://arxiv.org/abs/2612.06328",
-      "source": "ArXiv (Machine Learning)",
-      "summary": "arXiv:2612.06328v1 Announce Type: new  Abstract: Human causal knowledge offers a valuable yet underexplored source of structural information for causal discovery. However, eliciting and using such kno",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "Errata for the AutoLogi English Verifiers: Missing Global Rules, Mis-encoded Constraints, and Unsatisfiable Variants",
-      "url": "https://arxiv.org/abs/2612.06329",
-      "source": "ArXiv (Machine Learning)",
-      "summary": "arXiv:2612.06329v1 Announce Type: new  Abstract: AutoLogi grades open-ended logic-puzzle answers with a program verifier for each puzzle. While using the English test set in our own experiments, we fo",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
-      "url": "https://arxiv.org/abs/2612.06330",
-      "source": "ArXiv (Machine Learning)",
-      "summary": "arXiv:2612.06330v1 Announce Type: new  Abstract: Most sparse attention methods attend to a subset of keys, ignoring the rest and thereby amplifying any mistakes while entirely removing the ignored set",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
-      "url": "https://arxiv.org/abs/2612.06331",
-      "source": "ArXiv (Machine Learning)",
-      "summary": "arXiv:2612.06331v1 Announce Type: new  Abstract: Cross-institution credit modeling is a natural federated learning (FL) problem: borrower records are privacy-sensitive, while portfolios differ sharply",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "CORE-DRAFT: Cost-Reward Modeling for Draft Length Routing in Batched Speculative Decoding",
-      "url": "https://arxiv.org/abs/2612.06332",
-      "source": "ArXiv (Machine Learning)",
-      "summary": "arXiv:2612.06332v1 Announce Type: new  Abstract: Autoregressive large language model decoding advances one token per target-model step, leaving little parallel work within each request. Speculative de",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "Adversarial stability of null-space and residual networks",
-      "url": "https://arxiv.org/abs/2612.06333",
-      "source": "ArXiv (Machine Learning)",
-      "summary": "arXiv:2612.06333v1 Announce Type: new  Abstract: Null-space networks add a learned correction to a regularized reconstruction only in the null space of the forward operator, so their output is consist",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "Embedding Highly Localized Weather Conditions into Electricity Demand Forecasting through Deep Learning",
-      "url": "https://arxiv.org/abs/2612.06335",
-      "source": "ArXiv (Machine Learning)",
-      "summary": "arXiv:2612.06335v1 Announce Type: new  Abstract: Electricity demand is driven, in part, by heterogeneous local weather conditions, which are shifting under climate change. Here, we present a data-cent",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "TG-PFT: A Topography-Guided Progressive Focused Transformer for Flood Map Downscaling",
-      "url": "https://arxiv.org/abs/2612.06336",
-      "source": "ArXiv (Machine Learning)",
-      "summary": "arXiv:2612.06336v1 Announce Type: new  Abstract: Flood warning and emergency response require timely, accurate, and spatially detailed flood maps. Fine-grid hydrodynamic simulations provide such maps ",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
-      "url": "https://arxiv.org/abs/2612.06444",
-      "source": "ArXiv (NLP)",
-      "summary": "arXiv:2612.06444v1 Announce Type: new  Abstract: Large language models can solve multi-step problems with explicit chain-of-thought reasoning, but generating these extra tokens makes inference slow an",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
-      "url": "https://arxiv.org/abs/2612.06456",
-      "source": "ArXiv (NLP)",
-      "summary": "arXiv:2612.06456v1 Announce Type: new  Abstract: In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study",
-      "url": "https://arxiv.org/abs/2612.06464",
-      "source": "ArXiv (NLP)",
-      "summary": "arXiv:2612.06464v1 Announce Type: new  Abstract: The Grapheme-to-Phoneme (G2P) conversion task, which entails transforming a written text into its corresponding phonemic representation, is integral to",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "Beyond Translation: Testing When Culturally Adapted Bias and Toxicity Benchmarks Remain Comparable",
-      "url": "https://arxiv.org/abs/2612.06498",
-      "source": "ArXiv (NLP)",
-      "summary": "arXiv:2612.06498v1 Announce Type: new  Abstract: Bias and toxicity benchmarks are often adapted to new languages and cultures, and researchers compare scores from the original and adapted benchmarks. ",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "What Does Cross-Source On-Policy Distillation Transfer?",
-      "url": "https://arxiv.org/abs/2612.06556",
-      "source": "ArXiv (NLP)",
-      "summary": "arXiv:2612.06556v1 Announce Type: new  Abstract: On-policy distillation trains a student on its own samples using a teacher's token distributions. Recent studies show that out-of-domain prompts can ra",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "Same Diagnosis, Different Evidence Maps: A \"Rashomon Effect\" in Clinical Evidence Appraisal",
-      "url": "https://arxiv.org/abs/2612.06563",
-      "source": "ArXiv (NLP)",
-      "summary": "arXiv:2612.06563v1 Announce Type: new  Abstract: Agreement on a correct diagnosis can conceal disagreement about the evidence supporting it. We examine this gap across eight large language models on d",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients",
-      "url": "https://arxiv.org/abs/2612.06575",
-      "source": "ArXiv (NLP)",
-      "summary": "arXiv:2612.06575v1 Announce Type: new  Abstract: Clinical communication training requires learners to recognize and respond to patients' emotional cues. Large language model (LLM)-based virtual patien",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "Embedding Initialization from Pre-trained Language Models: Procrustes-Aligned Embeddings for Improved Training",
-      "url": "https://arxiv.org/abs/2612.06578",
-      "source": "ArXiv (NLP)",
-      "summary": "arXiv:2612.06578v1 Announce Type: new  Abstract: Large Language Models (LLMs) have grown in popularity since 2022. During this time, many different model architectures have been explored and many more",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "research"
     }
   ]
 }
