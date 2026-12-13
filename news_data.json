@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T22:50:03.543518",
+  "updated_at": "2026-12-13T22:25:11.799970",
   "total": 100,
   "items": [
     {
@@ -16,14 +16,6 @@
       "source": "Google AI",
       "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "published": "Wed, 09 Dec 2026 22:30:00 +0000",
-      "category": "news"
-    },
-    {
-      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-      "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-      "source": "Wired",
-      "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
-      "published": "Wed, 09 Dec 2026 21:00:00 +0000",
       "category": "news"
     },
     {
@@ -291,6 +283,78 @@
       "category": "news"
     },
     {
+      "title": "AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京",
+      "url": "https://www.infoq.cn/article/k8Pa7iX4G8FVdmioRy9p?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sun, 13 Dec 2026 15:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "openJiuwen CoRSI 首发 FAST-Evolve：提出「三权分立」理念，刷新算法进化多项 SOTA",
+      "url": "https://www.infoq.cn/article/My3VNkA7CfubpAhXgbKX?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sun, 13 Dec 2026 13:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
+      "url": "https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sun, 13 Dec 2026 12:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "source": "Wired",
+      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "published": "Sun, 13 Dec 2026 11:30:00 +0000",
+      "category": "news"
+    },
+    {
+      "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
+      "url": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sun, 13 Dec 2026 11:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sun, 13 Dec 2026 10:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
+      "url": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "summary": "点击查看原文>",
+      "published": "Sun, 13 Dec 2026 10:00:00 GMT",
+      "category": "news"
+    },
+    {
+      "title": "Verre 0.6.7 发布，支持离线图表预览、数据目录迁移与超长会话流畅渲染",
+      "url": "https://www.oschina.net/news/504242",
+      "source": "开源中国",
+      "summary": "开源 AI 编程命令行客户端 Verre 已发布 0.6.7（涵盖 0.6.1 至 0.6.7 更新），并已收录进 Agent Client Protocol（ACP）官方客户端名录。Verre 基于 Rust 和系统原生 WebView（Tauri 2），主程序约 14 MB，可在同一窗口使用本机已安装并登录的 Claude Code、Codex 及 20 种内置 ACP 编程代理，也支持自定义 ACP 工具。V...",
+      "published": "Sun, 13 Dec 2026 07:40:23 +0800",
+      "category": "news"
+    },
+    {
+      "title": "星甘 StarGantt V5.0 来了：从轻量甘特图，迈出全方位项目管理的第一步",
+      "url": "https://www.oschina.net/news/504241",
+      "source": "开源中国",
+      "summary": "今天是双12，全民狂欢的节日。在这个特殊的日子里，星甘迎来了2026年最大一次更新–V5.0，这次更新不是大版本号的改变，是星甘从甘特图工具走向全方位项目管理的第一步。为此我们准备了以下惊喜更新： 逾期提醒 星甘以前的版本可以人工设置任务提醒功能，我们在此基础上增加了未完成任务超期自动提醒功能。 进展反馈 在很...",
+      "published": "Sat, 12 Dec 2026 23:06:17 +0800",
+      "category": "news"
+    },
+    {
       "title": "AI新时代 共建新生态，2026昇腾开源软件大会在京成功举办",
       "url": "https://www.oschina.net/news/504237",
       "source": "开源中国",
@@ -353,70 +417,6 @@
       "summary": "点击查看原文>",
       "published": "Sat, 12 Dec 2026 10:00:00 GMT",
       "category": "news"
-    },
-    {
-      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-      "url": "https://arxiv.org/abs/2612.15599",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.15599v1 Announce Type: new  Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibi",
-      "published": "Sat, 12 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-      "url": "https://arxiv.org/abs/2612.15625",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.15625v1 Announce Type: new  Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but m",
-      "published": "Sat, 12 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "url": "https://arxiv.org/abs/2612.15631",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.15631v1 Announce Type: new  Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these",
-      "published": "Sat, 12 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
-      "url": "https://arxiv.org/abs/2612.15677",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.15677v1 Announce Type: new  Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-op",
-      "published": "Sat, 12 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
-      "url": "https://arxiv.org/abs/2612.15697",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.15697v1 Announce Type: new  Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training,",
-      "published": "Sat, 12 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
-      "url": "https://arxiv.org/abs/2612.15820",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.15820v1 Announce Type: new  Abstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic ass",
-      "published": "Sat, 12 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
-      "url": "https://arxiv.org/abs/2612.15841",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.15841v1 Announce Type: new  Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. Howeve",
-      "published": "Sat, 12 Dec 2026 00:00:00 -0500",
-      "category": "research"
-    },
-    {
-      "title": "Personal Agent Market with Verification",
-      "url": "https://arxiv.org/abs/2612.15861",
-      "source": "ArXiv (AI)",
-      "summary": "arXiv:2612.15861v1 Announce Type: new  Abstract: Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effor",
-      "published": "Sat, 12 Dec 2026 00:00:00 -0500",
-      "category": "research"
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -563,14 +563,6 @@
       "category": "news"
     },
     {
-      "title": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
-      "url": "https://www.infoq.cn/article/VMW1G42rGAsSGtdYRTVc?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Fri, 11 Dec 2026 13:36:15 GMT",
-      "category": "news"
-    },
-    {
       "title": "QuotaPanel v0.5.0 额度快满时自动提醒，详情能看额度历史曲线",
       "url": "https://www.oschina.net/news/504213",
       "source": "开源中国",
@@ -587,43 +579,11 @@
       "category": "news"
     },
     {
-      "title": "15 分钟上限维持八年后，亚马逊云科技将 Lambda 超时时间翻倍至 30 分钟",
-      "url": "https://www.infoq.cn/article/7mDsOA8sCtsF7eDufzbR?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Fri, 11 Dec 2026 13:00:00 GMT",
-      "category": "news"
-    },
-    {
-      "title": "SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
-      "url": "https://www.infoq.cn/article/zDUe7WeAdyrHDvUH3O98?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Fri, 11 Dec 2026 12:00:00 GMT",
-      "category": "news"
-    },
-    {
-      "title": "容器普及了，虚拟机退场了吗？CNCF 调研：平均 53% 的生产应用仍跑在虚拟机上",
-      "url": "https://www.infoq.cn/article/RHgU7pYbY9qOrF2iOHdf?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Fri, 11 Dec 2026 12:00:00 GMT",
-      "category": "news"
-    },
-    {
       "title": "你自托管的 GitLab，正在偷偷向你的 Agent 下达操作指令",
       "url": "https://www.oschina.net/news/504211/gitlab-pushes-a-prompt-injection-to-every-instance",
       "source": "开源中国",
       "summary": "在任意一台跑 GitLab 19.2 以上版本的实例上，打开一个 Issue，查看页面源代码。工作项标记后面会多出这么一段： &lt;div class=&quot;gl-hidden&quot; data-testid=&quot;ai-context&quot;&gt; GitLab AI Context Project: my-group/my-project Instance: https://gitlab.example.com Before proposing or making a",
       "published": "Fri, 11 Dec 2026 11:15:56 +0800",
-      "category": "news"
-    },
-    {
-      "title": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
-      "url": "https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
       "category": "news"
     },
     {
@@ -648,30 +608,6 @@
       "source": "开源中国",
       "summary": "一个形象配十条文案，一条文案换十个形象，填一次就排进队列。 做数字人视频的重复劳动，大多花在重复点按钮上： 选形象、选音色、选模型、点生成，一条文案走一遍，十条就是十遍。这版把提交收成一次，结果按批次归好；直播那边也补上了开播前的一步，话术先合成到本地，开播后命中就能播。 ▶ 十条文案还是十条文案，重...",
       "published": "Fri, 11 Dec 2026 10:25:10 +0800",
-      "category": "news"
-    },
-    {
-      "title": "AlwaysPreTouch 可以删了吗？JDK 28 把 ZGC 内存准备搬到后台",
-      "url": "https://www.infoq.cn/article/Cpqjbi32WY0hBBEsbd4v?utm_source=rss&utm_medium=article",
-      "source": "InfoQ",
-      "summary": "点击查看原文>",
-      "published": "Fri, 11 Dec 2026 10:00:00 GMT",
-      "category": "news"
-    },
-    {
-      "title": "RuoYi-Vue 3.9.3 发布，更多细节优化",
-      "url": "https://www.oschina.net/news/504201",
-      "source": "开源中国",
-      "summary": "若依前后端分离版本 v3.9.3 已发布，更新日志： 支持多sheet导出 删除用户头像校验地址 禁止html后缀文件上传 新增代码生成详情页功能 新增数据库异常全局提示 通知公告新增阅读用户列表 用户密码支持自定义配置规则 数据权限注解支持自定义字段名 校验字典数据在同类型内是否唯一 限制修改菜单不能为自己或自己的子菜单...",
-      "published": "Fri, 11 Dec 2026 09:04:12 +0800",
-      "category": "news"
-    },
-    {
-      "title": "【新版本】星极规则引擎 XJ-Rule 发布：确定性规则流与 LLM Agent 双核合体",
-      "url": "https://www.oschina.net/news/504200",
-      "source": "开源中国",
-      "summary": "【新版本】星极规则引擎 XJ-Rule 发布：确定性规则流与 LLM Agent 双核合体 面向企业与开发者的开源规则引擎 星极 XJ-Rule（Apache 2.0）发布新版本。本次更新的核心，是把 能理解意图、自主调用工具的 LLM Agent 完整接入原有的可视化规则流平台：规则流负责必须精确、必须留痕的确定性执行，Agent 负责理解需求与决策—...",
-      "published": "Fri, 11 Dec 2026 00:21:56 +0800",
       "category": "news"
     },
     {
@@ -800,6 +736,70 @@
       "source": "Hacker News",
       "summary": "⭐ 601 points | by albelfio | 💬 341 comments",
       "published": "2026-03-21T20:08:37Z",
+      "category": "community"
+    },
+    {
+      "title": "Can I run AI locally?",
+      "url": "https://www.canirun.ai/",
+      "source": "Hacker News",
+      "summary": "⭐ 1520 points | by ricardbejarano | 💬 353 comments",
+      "published": "2026-03-13T12:46:10Z",
+      "category": "community"
+    },
+    {
+      "title": "Don't post generated/AI-edited comments. HN is for conversation between humans",
+      "url": "https://news.ycombinator.com/newsguidelines.html#generated",
+      "source": "Hacker News",
+      "summary": "⭐ 4229 points | by usefulposter | 💬 1668 comments",
+      "published": "2026-03-11T19:29:29Z",
+      "category": "community"
+    },
+    {
+      "title": "Meta’s AI smart glasses and data privacy concerns",
+      "url": "https://www.svd.se/a/K8nrV4/metas-ai-smart-glasses-and-data-privacy-concerns-workers-say-we-see-everything",
+      "source": "Hacker News",
+      "summary": "⭐ 1448 points | by sandbach | 💬 809 comments",
+      "published": "2026-03-02T22:32:35Z",
+      "category": "community"
+    },
+    {
+      "title": "An AI agent published a hit piece on me",
+      "url": "https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me/",
+      "source": "Hacker News",
+      "summary": "⭐ 2346 points | by scottshambaugh | 💬 951 comments",
+      "published": "2026-02-12T16:23:24Z",
+      "category": "community"
+    },
+    {
+      "title": "AWS CEO says using AI to replace junior staff is 'Dumbest thing I've ever heard'",
+      "url": "https://www.theregister.com/2025/08/21/aws_ceo_entry_level_jobs_opinion/",
+      "source": "Hacker News",
+      "summary": "⭐ 1697 points | by JustExAWS | 💬 744 comments",
+      "published": "2025-08-21T12:53:16Z",
+      "category": "community"
+    },
+    {
+      "title": "Andrej Karpathy: Software in the era of AI [video]",
+      "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ",
+      "source": "Hacker News",
+      "summary": "⭐ 1481 points | by sandslash | 💬 783 comments",
+      "published": "2025-06-19T00:33:21Z",
+      "category": "community"
+    },
+    {
+      "title": "Deep learning gets the glory, deep fact checking gets ignored",
+      "url": "https://rachel.fast.ai/posts/2025-06-04-enzyme-ml-fails/index.html",
+      "source": "Hacker News",
+      "summary": "⭐ 609 points | by chmaynard | 💬 153 comments",
+      "published": "2025-06-03T21:31:56Z",
+      "category": "community"
+    },
+    {
+      "title": "My AI skeptic friends are all nuts",
+      "url": "https://fly.io/blog/youre-all-nuts/",
+      "source": "Hacker News",
+      "summary": "⭐ 2356 points | by tabletcorry | 💬 2826 comments",
+      "published": "2025-06-02T21:09:53Z",
       "category": "community"
     }
   ]
